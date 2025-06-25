@@ -116,9 +116,3 @@ Nếu bạn gặp bất kỳ vấn đề nào trong quá trình sử dụng, vui
 
 Được phát triển bởi [lowji194](https://github.com/lowji194).
 ```
-
-### Các thay đổi đã thực hiện:
-1. **Tổ chức lại nội dung**: Thêm mục lục để dễ điều hướng.
-2. **Định dạng chuyên nghiệp**: Sử dụng các đoạn mã rõ ràng, dễ đọc.
-3. **Ngôn ngữ chính xác**: Chỉnh sửa các lỗi cú pháp và cải thiện cách diễn đạt.
-4. **Tạo sự nhất quán**: Đảm bảo các phần nội dung được trình bày đồng nhất.
