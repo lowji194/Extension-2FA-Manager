@@ -44,8 +44,37 @@ If initialization fails, check the Apps Script execution history and spreadsheet
 
 Report issues with a reproducible test case using fictional entries. Include the Apps Script error and client version, if relevant, but never share authentication secrets.
 
+## Detailed worksheet behavior
+
+On the first run, the script creates the expected header row when needed:
+
+| Column | Meaning |
+| --- | --- |
+| ID | Sequential entry identifier |
+| Name | User-supplied display name |
+| Website | Associated website |
+| TwoFA_Code | Sensitive authentication material; use dummy values for evaluation |
+
+The existing sheet is reused when the expected header is already present. The implementation reapplies table formatting (borders, centered text and header styling) and renumbers IDs after additions or deletions.
+
+## Client and backend configuration
+
+The packaged client and Apps Script implementation have an authorization setting and a deployment URL. The historical README included example values for these; do not reuse them or publish a deployment that exposes authentication seeds. Evaluate with a private spreadsheet and fictional data only.
+
+The backend contains add, delete and list operations. Delete can match an ID or a code, and listing returns structured entry records. A public list endpoint for authentication seeds would be a significant security risk, so the production deployment should be redesigned around authenticated access and a dedicated secrets store before real use.
+
+## Original installation flow
+
+Create a private Google Sheet, open Extensions > Apps Script, create a project, add Update2FA.gs and save the script. Inspect authorization and sheet initialization before running it against a test spreadsheet. The archive is distributed separately from the backend and should be reviewed before installation.
+
 ## Licensing
 
 No standalone license is included in this repository at the time of review. Public availability does not imply a license to redistribute the code. Contact the maintainer for licensing questions.
 
 Maintained by [lowji194](https://github.com/lowji194).
+
+## Support the project
+
+If this project is useful, consider starring the repository, reporting issues or supporting ongoing development.
+
+<p align="center"><a href="https://theloi.io.vn"><img src="https://raw.githubusercontent.com/lowji194/lowji194/main/assets/donate-qr.svg" alt="Support the maintainer" width="240"></a></p>
