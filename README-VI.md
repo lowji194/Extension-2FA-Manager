@@ -115,7 +115,6 @@ Nếu bạn gặp bất kỳ vấn đề nào trong quá trình sử dụng, vui
 ## 5. Tác giả
 
 Được phát triển bởi [lowji194](https://github.com/lowji194).
-```
 
 ---
 
